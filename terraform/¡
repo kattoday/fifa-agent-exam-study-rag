@@ -1,0 +1,40 @@
+# --- Terraform ---
+# Local terraform directory
+.terraform/
+# State files (contains your infrastructure passwords and IDs)
+*.tfstate
+*.tfstate.*
+# Crash logs
+crash.log
+# Variables files (if you create them later to hide secrets)
+*.tfvars
+*.tfvars.json
+
+# --- Go ---
+# Compiled binaries
+test/validator
+test/chat
+# If you run 'go build'
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+# Dependency folders
+vendor/
+
+# --- AWS & Environment ---
+# Local AWS credentials (never push these!)
+.aws/
+# Environment variable files
+.env
+.env.local
+
+# --- Operating System ---
+# MacOS noise
+.DS_Store
+# Vim swap files
+*.swp
+# Termux / Linux temp files
+*~
+
